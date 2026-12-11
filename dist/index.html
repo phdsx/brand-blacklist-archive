@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="可检索的品牌黑名单档案，包含事件时间线、存档截图及原始来源。">
+  <meta name="theme-color" content="#171d18">
+  <title>品牌黑名单数据库</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">跳至主要内容</a>
+  <aside class="sidebar">
+    <a class="identity" href="./" aria-label="品牌黑名单首页">
+      <img src="mark.svg" width="39" height="39" alt="">
+      <span><strong>品牌黑名单</strong><small>BRAND ARCHIVE</small></span>
+    </a>
+    <nav id="navigation" aria-label="档案导航"></nav>
+    <div class="side-foot"><span class="side-indicator"></span><div>数据库快照<small id="side-date">读取中</small></div></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="crumb"><span>品牌黑名单</span><span class="crumb-divider" aria-hidden="true">/</span><strong id="crumb">档案总览</strong></div>
+      <a class="top-link" href="?view=about" id="about-link">收录说明</a>
+    </header>
+    <main id="content" tabindex="-1" aria-busy="true"><p class="loading" role="status">正在读取品牌档案…</p></main>
+    <noscript><p class="loading">请启用 JavaScript 查看品牌档案，或<a href="database/blacklist.json">直接打开数据库</a>。</p></noscript>
+  </div>
+  <dialog id="lightbox" aria-label="存档截图"></dialog>
+</body>
+</html>
